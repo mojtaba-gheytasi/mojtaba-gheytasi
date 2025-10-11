@@ -16,6 +16,7 @@
 ![ElasticSearch](https://www.vectorlogo.zone/logos/elastic/elastic-ar21.svg)
 ![RabbitMQ](https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-ar21.svg)
 ![Docker](https://www.vectorlogo.zone/logos/docker/docker-ar21.svg)
+![Kubernetes](https://www.vectorlogo.zone/logos/kubernetes/kubernetes-ar21.svg)
 ![AWS](https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-ar21.svg)
 ![Jenkins](https://www.vectorlogo.zone/logos/jenkins/jenkins-ar21.svg)
 ![Linux](https://www.vectorlogo.zone/logos/linux/linux-ar21.svg)
