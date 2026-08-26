@@ -6,8 +6,8 @@
 
 ### WHAT I KNOW
 
-![PHP](https://www.vectorlogo.zone/logos/php/php-ar21.svg)
 ![Go](https://www.vectorlogo.zone/logos/golang/golang-horizontal.svg)
+![PHP](https://www.vectorlogo.zone/logos/php/php-ar21.svg)
 ![Symfony](https://www.vectorlogo.zone/logos/symfony/symfony-ar21.svg)
 ![Laravel](https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg)
 ![MySQL](https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg)
